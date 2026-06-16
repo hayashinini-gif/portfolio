@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box; 
+  list-style: none;      
+  text-decoration: none;  
+}
+
+
+:root {
+  --color-bg: #1e1e1e;                        /* Main dark grey background */
+  --color-bg-variant: #2a2a2a;                /* Slightly lighter grey for cards */
+  --color-primary: #4ecdc4;                   /* Teal accent — buttons, highlights */
+  --color-primary-light: rgba(78,205,196,0.15); /* Very subtle teal for hover bg */
+  --color-white: #ffffff;                     /* Pure white for headings */
+  --color-light: rgba(255,255,255,0.60);      /* Dimmed white for body text */
+  --transition: all 0.4s ease;               /* Smooth animation used everywhere */
+  --border-radius: 12px;                     /* Rounded corners used on cards */
+  --container-width: 75%;                    /* Max page content width */
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-white);
+  line-height: 1.7; 
+}
+
+html {
+  scroll-behavior: smooth;
+}
+.container {
+  width: var(--container-width);
+  max-width: 1100px;
+  margin: 0 auto; /* centers the container horizontally */
+}
+
+section {
+  padding: 5rem 0;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.section-title h2 {
+  font-size: 2rem;
+  font-weight: 600;
+  color: var(--color-white);
+}
+
+.section-title h2 span {
+  color: var(--color-primary);
+}
+
+.section-title p {
+  color: var(--color-light);
+  margin-top: 0.5rem;
+  font-size: 0.95rem;
+}
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.8rem;
+  border-radius: 50px; 
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.btn-primary {
+  background: var(--color-primary);
+  color: #1e1e1e; 
+  border: 2px solid var(--color-primary);
+}
+
+.btn-primary:hover {
+  background: transparent;
+  color: var(--color-primary);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--color-primary);
+  border: 2px solid var(--color-primary);
+}
+
+.btn-outline:hover {
+  background: var(--color-primary);
+  color: #1e1e1e;
+}

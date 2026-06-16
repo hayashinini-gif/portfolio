@@ -1,0 +1,54 @@
+.tools-section {
+  background: var(--color-bg-variant);
+}
+
+.tools-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 1.5rem;
+}
+
+.tool-card {
+  background: var(--color-bg);
+  border: 1px solid rgba(78, 205, 196, 0.12);
+  border-radius: var(--border-radius);
+  padding: 1.8rem 1rem;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.7rem;
+  text-align: center;
+
+  transition: var(--transition);
+  cursor: default;
+}
+
+.tool-card:hover {
+  border-color: var(--color-primary);
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(78, 205, 196, 0.15);
+}
+
+.tool-icon {
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
+}
+
+
+.tool-card h4 {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--color-white);
+}
+
+
+.tool-level {
+  font-size: 0.72rem;
+  color: var(--color-primary);
+  background: var(--color-primary-light);
+  padding: 0.2rem 0.7rem;
+  border-radius: 50px;
+  font-weight: 500;
+}
