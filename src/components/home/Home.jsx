@@ -1,6 +1,6 @@
 import React from 'react'
 import './home.css'
-import CV from '../../assets/CV.pdf'
+import CV from '../../assets/CV.pdf'  
 import me from '../../assets/Me.png'
 
 
