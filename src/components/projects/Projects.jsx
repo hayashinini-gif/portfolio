@@ -2,6 +2,12 @@ import React from 'react'
 import './projects.css'
 import p1 from '../../assets/figma1.png'
 import p2 from '../../assets/checkout.png'
+import p4 from '../../assets/Gars.png'
+import p3 from '../../assets/opti.png'
+import p5 from '../../assets/spark.png'
+import p6 from '../../assets/log.png'
+import p8 from '../../assets/use.png'
+import p7 from '../../assets/case.png'
 
 const projectsData = [
   {
@@ -17,6 +23,48 @@ const projectsData = [
     title: 'Checkout Website Page',
     description: 'A responsive web application built with React and Node.js.',
     github: 'https://github.com/hayashinini-gif/checkout', 
+  },
+  {
+    id: 3,
+    image: p3,
+    title: 'OptiCart Online Appliances Shopping Website',
+    description: 'A Full Stack E-CCommerce Web Application built with React, Node.js, Express.js, and MongoDB.',
+    github: 'https://github.com/hayashinini-gif/MERN-Stack', 
+  },
+   {
+    id: 4,
+    image: p4,
+    title: 'GameZone Arena Website',
+    description: 'Gaming Arena Reservation System built with Next.js,TypeScript, and MongoDB.',
+    github: 'https://github.com/hayashinini-gif/Next.js-Project', 
+  },
+  {
+    id: 5,
+    image: p5,
+    title: 'Sparkly Online Learning Platform',
+    description: 'An online learning platform built with Vue 3, TypeScript, NestJS, and MongoDB  ',
+    github: 'https://github.com/hayashinini-gif/Next.js-Project', 
+  },
+   {
+    id: 6,
+    image: p6,
+    title: 'Wholesale Accounting Business Management System',
+    description: 'An online learning platform built with Vue 3, TypeScript, NestJS, and MongoDB  ',
+    github: 'https://github.com/hayashinini-gif/Wholesale-Accounting-Business-Management-System-Python-Django-', 
+  },
+   {
+    id: 7,
+    image: p7,
+    title: 'Cases Management System',
+    description: 'An online learning platform built with Vue 3, TypeScript, NestJS, and MongoDB  ',
+    github: 'https://github.com/hayashinini-gif/Cases-Management-System', 
+  },
+   {
+    id: 8,
+    image: p8,
+    title: 'User Management System',
+    description: 'An online learning platform built with Vue 3, TypeScript, NestJS, and MongoDB  ',
+    github: 'https://github.com/hayashinini-gif/User-management-FastAPI-React', 
   },
 ]
 

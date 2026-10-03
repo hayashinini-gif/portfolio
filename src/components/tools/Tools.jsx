@@ -7,6 +7,12 @@ import css3Icon       from '../../assets/css3.svg'
 import nodejsIcon     from '../../assets/nodejs.svg'
 import mongodbIcon    from '../../assets/mongodb.svg'
 import figmaIcon      from '../../assets/figma.svg'
+import pythonIcon     from '../../assets/python.svg'
+import nestjsIcon     from '../../assets/nestjs.svg'
+import vueIcon        from '../../assets/vue.svg'
+import expressIcon    from '../../assets/express.svg'
+import nextjsIcon     from '../../assets/nextjs.svg'
+import typescriptIcon from '../../assets/typescript.svg'
 
 const toolsData = [
   { name: 'React',       icon: reactIcon,      level: 'Intermediate' },
@@ -15,6 +21,12 @@ const toolsData = [
   { name: 'Node.js',     icon: nodejsIcon,     level: 'Beginner'     },
   { name: 'MongoDB',     icon: mongodbIcon,    level: 'Beginner'     },
   { name: 'Figma',       icon: figmaIcon,      level: 'Intermediate' },
+  { name: 'Python',      icon: pythonIcon,     level: 'Intermediate' },
+  { name: 'TypeScript',  icon: typescriptIcon, level: 'Intermediate' },
+  { name: 'Next.js',     icon: nextjsIcon,     level: 'Intermediate' },
+  { name: 'Express',     icon: expressIcon,    level: 'Intermediate' },
+  { name: 'NestJS',      icon: nestjsIcon,     level: 'Beginner'     },
+  { name: 'Vue 3',       icon: vueIcon,        level: 'Beginner'     },
 ]
 
 function Tools() {

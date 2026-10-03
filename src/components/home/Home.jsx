@@ -1,6 +1,7 @@
 import React from 'react'
 import './home.css'
 import CV from '../../assets/CV.pdf'
+import me from '../../assets/me.png'
 
 
 import profilePhoto from '../../assets/haya1.png'
@@ -15,7 +16,7 @@ function Home() {
       <div className="container home-content">
 
         <div className="home-photo-wrapper">
-          <img src={profilePhoto} alt="Haya - Full stack Developer" className="home-photo" />
+          <img src={me} alt="Haya - Full stack Developer" className="home-photo" />
         </div>
 
 
@@ -25,7 +26,7 @@ function Home() {
         <h1 className="home-name">Haya</h1>
 
 
-        <h2 className="home-title">Full Stack Developer</h2>
+        <h2 className="home-title">Full Stack Web Developer</h2>
 
         <p className="home-bio">
           Full stack developer focused on quality, clarity, and craft. I build responsive,

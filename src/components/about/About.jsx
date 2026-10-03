@@ -30,7 +30,7 @@ function About() {
               </div>
 
               <div className="stat-card">
-                <h3>6+</h3>
+                <h3>5+</h3>
                 <p>Projects Completed</p>
               </div>
 
