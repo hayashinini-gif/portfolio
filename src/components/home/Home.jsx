@@ -1,7 +1,7 @@
 import React from 'react'
 import './home.css'
 import CV from '../../assets/CV.pdf'
-import me from '../../assets/me.png'
+import me from '../../assets/Me.png'
 
 
 import profilePhoto from '../../assets/haya1.png'
